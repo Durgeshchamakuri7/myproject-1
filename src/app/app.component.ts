@@ -6,5 +6,5 @@ import { Component } from '@angular/core';
   styleUrl: './app.component.css'
 })
 export class AppComponent {
-  title = 'myproject-1';
+  title = 'OSAMR - Corporate Uniform Supplier';
 }

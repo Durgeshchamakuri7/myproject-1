@@ -1,0 +1,101 @@
+.nav-link {
+  color: #333 !important;
+  transition: color 0.3s;
+}
+
+.nav-link:hover {
+  color: #1a73e8 !important;
+}
+
+/* Logo Container - Simple Circular */
+.logo-container {
+  width: 80px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 50%; /* Makes it circular */
+  transition: all 0.3s ease;
+}
+
+.logo-container:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Company Logo - Circular */
+.company-logo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Use cover for better circular fit */
+  border-radius: 50%;
+  transition: all 0.3s ease;
+}
+
+.company-logo:hover {
+  transform: scale(1.05);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .logo-container {
+    width: 50px;
+    height: 50px;
+  }
+  
+  .navbar-brand h2 {
+    font-size: 1.5rem;
+  }
+  
+  .navbar-brand p {
+    font-size: 0.7rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .logo-container {
+    width: 45px;
+    height: 45px;
+  }
+  
+  .navbar-brand h2 {
+    font-size: 1.3rem;
+  }
+}
+
+/* Brand text styling */
+.brand-text h2 {
+  color: #1a73e8;
+  font-weight: 700;
+  margin-bottom: 0.2rem;
+}
+
+.brand-text p {
+  color: #666;
+  font-size: 0.8rem;
+  margin-bottom: 0;
+}
+
+/* Active navigation link styling */
+.nav-link.active {
+  color: #1a73e8 !important;
+  font-weight: 600 !important;
+  position: relative;
+}
+
+.nav-link.active::after {
+  content: '';
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background-color: #1a73e8;
+  border-radius: 1px;
+}
+
+/* Smooth scroll offset for fixed navbar */
+section {
+  scroll-margin-top: 80px; /* Adjust based on navbar height */
+}

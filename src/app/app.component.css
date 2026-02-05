@@ -1,0 +1,15 @@
+/* Smooth scrolling for the entire app */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Adjust scroll offset for fixed navbar */
+:target {
+  scroll-margin-top: 80px;
+}
+
+/* Ensure sections have proper spacing */
+section {
+  padding-top: 20px;
+  padding-bottom: 20px;
+}

@@ -1,0 +1,38 @@
+<section class="delivery-section py-5" id="about">
+  <div class="container">
+    <h2 class="text-center mb-5 fw-bold">Delhi NCR Delivery Focus</h2>
+    <div class="row">
+      <div class="col-lg-6 mb-4">
+        <div class="card h-100 border-0 shadow-sm">
+          <div class="card-body p-4">
+            <h5 class="card-title fw-bold mb-4">
+              <mat-icon class="me-2">location_on</mat-icon> Regular Delivery In:
+            </h5>
+            <div class="d-flex flex-wrap gap-2">
+              <span class="badge bg-primary p-3 fs-6" *ngFor="let city of deliveryCities">
+                {{city}}
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6 mb-4">
+        <div class="card h-100 border-0 shadow-sm">
+          <div class="card-body p-4">
+            <div *ngFor="let feature of features" class="mb-3">
+              <div class="d-flex align-items-center">
+                <mat-icon class="text-primary me-3">{{feature.icon}}</mat-icon>
+                <h6 class="mb-0 fw-bold">{{feature.title}}</h6>
+              </div>
+            </div>
+            <div class="mt-4">
+              <button mat-raised-button color="primary" class="w-100">
+                <mat-icon>phone</mat-icon> Contact for Delivery Inquiry
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

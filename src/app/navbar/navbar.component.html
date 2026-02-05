@@ -1,0 +1,36 @@
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center" href="#home" (click)="scrollToSection('home', $event)" style="text-decoration: none;">
+      <!-- Logo -->
+      <div class="logo-container me-3">
+        <img 
+          src="assets/images/company-logo.jpeg" 
+          alt="OSAMR Uniforms Logo" 
+          class="company-logo"
+          onerror="this.src='assets/images/company-logo.jpeg'; this.onerror=null;"
+        >
+      </div>
+      <div class="brand-text">
+        <h2 class="mb-0">OSAAR</h2>
+        <!-- <p class="mb-0">Corporate Uniform Supplier</p> -->
+      </div>
+    </a>
+    
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item" *ngFor="let item of navItems">
+          <a class="nav-link mx-2" 
+             href="#{{item.id}}" 
+             (click)="scrollToSection(item.id, $event)"
+             style="font-weight: 500;">
+           <b> {{item.name}}</b>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>

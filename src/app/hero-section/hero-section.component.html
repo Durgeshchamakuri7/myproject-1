@@ -1,0 +1,27 @@
+<section class="hero-section py-5" id="home">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-8">
+        <h1 class="display-5 fw-bold mb-3">{{title}}</h1>
+        <p class="lead mb-4">{{subtitle}}</p>
+        <div class="d-flex flex-wrap gap-3">
+          <button mat-raised-button color="primary" class="btn-custom" (click)="onGetQuote()">
+            <mat-icon>request_quote</mat-icon> Get Bulk Quote
+          </button>
+          <button mat-stroked-button color="primary" class="btn-custom" (click)="onWhatsApp()">
+            <mat-icon>chat</mat-icon> WhatsApp Now
+          </button>
+        </div>
+      </div>
+      <div class="col-lg-4 mt-4 mt-lg-0">
+        <div class="card shadow border-0">
+          <div class="card-body text-center p-4">
+            <mat-icon class="display-4 text-primary mb-3">business</mat-icon>
+            <h5 class="card-title">Trusted Supplier</h5>
+            <p class="card-text">Serving Delhi NCR businesses with quality uniforms since 2010</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

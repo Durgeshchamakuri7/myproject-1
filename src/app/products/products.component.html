@@ -1,0 +1,23 @@
+<section class="products-section py-5" id="products">
+  <div class="container">
+    <h2 class="text-center mb-5 fw-bold">Product Categories</h2>
+    <div class="row">
+      <div class="col-md-3 col-sm-6 mb-4" *ngFor="let product of products">
+        <div class="card h-100 border-0 shadow-sm">
+          <div class="card-body p-4">
+            <div class="d-flex align-items-start mb-3">
+              <mat-icon class="text-primary me-3"> {{product.icon}} </mat-icon>
+              <div>
+                <h5 class="card-title fw-bold mb-1">{{product.name}}</h5>
+                <p class="card-text text-muted mb-3">{{product.description}}</p>
+              </div>
+            </div>
+            <button mat-stroked-button color="primary" class="w-100" (click)="getPrice(product.name)">
+              Get Quote
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

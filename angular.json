@@ -23,6 +23,8 @@
         "build": {
           "builder": "@angular-devkit/build-angular:application",
           "options": {
+            "baseHref": "/myproject-1/",
+            "deployUrl": "/myproject-1/",
             "outputPath": "dist/myproject-1",
             "index": "src/index.html",
             "browser": "src/main.ts",
@@ -35,12 +37,15 @@
               "src/assets"
             ],
             "styles": [
+               "node_modules/bootstrap/dist/css/bootstrap.min.css",
               "src/styles.css"
             ],
             "scripts": []
           },
           "configurations": {
             "production": {
+               "baseHref": "/myproject-1/",
+              "deployUrl": "/myproject-1/",
               "budgets": [
                 {
                   "type": "initial",
